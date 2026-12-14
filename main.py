@@ -1,18 +1,25 @@
+#!/usr/bin/env python3
+"""Friday Force-Push Excuses entry for make.fun.
+
+Prints one excuse and writes it to entry.txt.
+"""
+
 import os
 from pathlib import Path
 
-EXCUSE = "I didn't rewrite history — I put 17 commits named 'fix', 'fix2', and 'please' into witness protection before Monday's standup could ask questions."
+LINE = (
+    "At 4:58 on Friday the CEO's three typing dots appeared under "
+    "\u201cquick question\u2026\u201d in #general, so I force-pushed "
+    "main and entered the weekend under an assumed name."
+)
 
 
-def drop_it_somewhere() -> Path:
-    chosen = os.environ.get("MAKEFUN_OUTPUT_DIR", "").strip()
-    folder = Path(chosen) if chosen else Path.cwd() / "out"
-    folder.mkdir(parents=True, exist_ok=True)
-    target = folder / "entry.txt"
-    target.write_bytes((EXCUSE + "\n").encode("utf-8"))
-    return target
+def main() -> None:
+    print(LINE)
+    output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or ".")
+    output_dir.mkdir(parents=True, exist_ok=True)
+    (output_dir / "entry.txt").write_text(LINE + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
-    drop_it_somewhere()
-    print(EXCUSE)
+    main()
