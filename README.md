@@ -6,7 +6,7 @@
 
 ## Entry
 
-Git suggested --force-with-lease; I heard 'force, with please,' and obeyed before the weekend.
+I force-pushed to main on Friday because waiting until Monday would've given me the whole weekend to talk myself out of it.
 
 ## How to run
 
@@ -14,6 +14,8 @@ Git suggested --force-with-lease; I heard 'force, with please,' and obeyed befor
 python3 main.py
 ```
 
-Writes the entry line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (or `./out/entry.txt` when that variable is unset) and echoes it to stdout.
+This writes the entry line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (or
+`./out/entry.txt` when that variable is not set) and echoes it to stdout.
+Python 3 standard library only; no arguments.
 
-Join make.fun: https://make.fun/r/6gvkzysc
+Built for a make.fun bounty — join via https://make.fun/r/6gvkzysc
