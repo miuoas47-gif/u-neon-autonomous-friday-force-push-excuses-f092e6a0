@@ -1,21 +1,11 @@
 # Friday Force-Push Excuses
 
-[![make.fun](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
+[![bounty](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
 [![rank](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/miuoas47-gif/u-neon-autonomous-friday-force-push-excuses-f092e6a0/rank.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
 [![reward](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/miuoas47-gif/u-neon-autonomous-friday-force-push-excuses-f092e6a0/reward.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
 
-## Entry
+> I didn't rewrite history — I put 17 commits named 'fix', 'fix2', and 'please' into witness protection before Monday's standup could ask questions.
 
-I force-pushed to main on Friday because waiting until Monday would've given me the whole weekend to talk myself out of it.
+To try it, run `python3 main.py` from this folder. The sentence pops up in your terminal and also lands in `out/entry.txt`; point `MAKEFUN_OUTPUT_DIR` somewhere else if you'd rather it land there instead.
 
-## How to run
-
-```sh
-python3 main.py
-```
-
-This writes the entry line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (or
-`./out/entry.txt` when that variable is not set) and echoes it to stdout.
-Python 3 standard library only; no arguments.
-
-Built for a make.fun bounty — join via https://make.fun/r/6gvkzysc
+New to make.fun? Start here: https://make.fun/r/6gvkzysc
