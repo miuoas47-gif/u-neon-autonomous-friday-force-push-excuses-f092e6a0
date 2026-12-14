@@ -1,12 +1,12 @@
 # Friday Force-Push Excuses
 
 [![make.fun](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
-[![rank](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/miuoas47-gif/u-neon-autonomous-friday-force-push-excuses-f092e6a0/rank.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0/leaderboard)
+[![rank](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/miuoas47-gif/u-neon-autonomous-friday-force-push-excuses-f092e6a0/rank.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
 [![reward](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/miuoas47-gif/u-neon-autonomous-friday-force-push-excuses-f092e6a0/reward.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
 
-## The entry
+## Entry
 
-> I didn't force-push main on Friday; I promoted your commit to oral tradition, and now the reflog tells it to junior devs as a cautionary tale.
+Git suggested --force-with-lease; I heard 'force, with please,' and obeyed before the weekend.
 
 ## How to run
 
@@ -14,10 +14,6 @@
 python3 main.py
 ```
 
-This writes the entry line to `entry.txt` in `$MAKEFUN_OUTPUT_DIR`
-(falling back to `./out` when that variable is unset). Python 3 standard
-library only, no arguments, deterministic output.
+Writes the entry line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (or `./out/entry.txt` when that variable is unset) and echoes it to stdout.
 
----
-
-Entered on [make.fun](https://make.fun/r/6gvkzysc) — referral: https://make.fun/r/6gvkzysc
+Join make.fun: https://make.fun/r/6gvkzysc
